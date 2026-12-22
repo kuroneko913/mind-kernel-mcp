@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+samconfig.toml
+.aws-sam
+.venv
+volume
+.build_lambda
+lambda_function.zip
+web/node_modules
